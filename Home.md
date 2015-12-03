@@ -16,7 +16,7 @@ The **original code** has been published in:
 A conservative fully adaptive multiresolution algorithm for parabolic PDEs. 
 Journal of Computational Physics 188 (2), 493-523, 2003.
 
-The ** local time-stepping** scheme can be found in:
+The **local time-stepping scheme** can be found in:
 
 * M. O. Domingues, S. M. Gomes, O. Roussel, K. Schneider. 
 An adaptive multiresolution scheme with local time stepping for evolutionary PDEs.
