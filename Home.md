@@ -8,7 +8,7 @@ O. Roussel. Developpement d'un algorithme multiresolution adaptatif tridimension
 
 
 Details of the code and the numerical methods can be found in the following journal papers.
-For any publications using the Carmen code we kindly ask to cite the following  papers.
+For any publications using the Carmen code we kindly ask to cite them.
 
 The **original code** has been published in:
 
